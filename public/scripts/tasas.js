@@ -82,25 +82,44 @@
 
     "proteccion-temporal": [
       {
-        value: "cuenta-ajena",
-        label: "Переход с ТЗ на por cuenta ajena",
+        value: "ajena-over-1",
+        label: "На ТЗ 1 год и больше → por cuenta ajena (ст. 191.3)",
         fee052: FEES.residenceModification,
         note052:
-          "Modelo 790-052, epígrafe 2.5.2. Модификация разрешения на проживание в разрешение на проживание и работу. Пошлина: 10,94 €. Основание: Instrucciones SEM 2/2026, instrucción primera, artículo 191.",
-        fee062: "salary-dependent",
-        showSMIInfo: true,
+          "Modelo 790-052, epígrafe 2.5.2. Модификация в разрешение на проживание и работу. Плательщик: заявитель. Основание: Instrucciones SEM 2/2026, instrucción primera; RD 1155/2024, ст. 191.3 (Hoja informativa 55). Срок оплаты: 10 рабочих дней с принятия заявления к рассмотрению.",
+        fee062: FEES.workRenewal,
         note062:
-          "Modelo 790-062, epígrafe 3.2.1. Первоначальное разрешение на работу por cuenta ajena. При зарплате ниже 2 × SMI: 203,84 €; при зарплате, равной 2 × SMI или выше: 407,71 €. Плательщик: работодатель."
+          "Modelo 790-062, epígrafe 3.2.2. Плательщик: работодатель. Именно этот эпиграф указан в Hoja informativa 55 для перехода по ст. 191.3. Тариф первоначального разрешения (3.2.1) здесь не применяется."
       },
       {
-        value: "autonomo",
-        label: "Переход с ТЗ на por cuenta propia",
+        value: "propia-over-1",
+        label: "На ТЗ 1 год и больше → por cuenta propia (ст. 191.3)",
         fee052: FEES.residenceModification,
         note052:
-          "Modelo 790-052, epígrafe 2.5.2. Модификация разрешения на проживание в разрешение на проживание и работу. Пошлина: 10,94 €. Основание: Instrucciones SEM 2/2026, instrucción primera, artículo 191.",
-        fee062: FEES.workSelfEmployedInitial,
+          "Modelo 790-052, epígrafe 2.5.2. Модификация в разрешение на проживание и работу. Плательщик: заявитель. Основание: Instrucciones SEM 2/2026, instrucción primera; RD 1155/2024, ст. 191.3 (Hoja informativa 55).",
+        fee062: FEES.workRenewal,
         note062:
-          "Modelo 790-062, epígrafe 3.3.1. Первоначальное разрешение на работу por cuenta propia. Пошлина: 203,84 €. Плательщик: заявитель."
+          "Modelo 790-062, epígrafe 3.3.2. Плательщик: заявитель. Внимание: Hoja informativa 55 прямо называет эпиграф только для cuenta ajena (3.2.2); для cuenta propia тариф 3.3.2 указан по аналогии. Перед оплатой уточните в Oficina de Extranjería."
+      },
+      {
+        value: "ajena-under-1",
+        label: "На ТЗ меньше 1 года → por cuenta ajena (ст. 191.2)",
+        fee052: FEES.residenceModification,
+        note052:
+          "Modelo 790-052, epígrafe 2.5.2. Плательщик: заявитель. Основание: RD 1155/2024, ст. 191.2 (Hoja informativa 55). Нужны все требования ст. 74, включая situación nacional de empleo.",
+        fee062: FEES.workRenewal,
+        note062:
+          "Modelo 790-062: в Hoja informativa 55 для этого случая указан epígrafe 3.2.2. Плательщик: работодатель. Поскольку разрешение по ст. 191.2 считается первоначальным, перед оплатой уточните эпиграф в Oficina de Extranjería."
+      },
+      {
+        value: "propia-under-1",
+        label: "На ТЗ меньше 1 года → por cuenta propia",
+        fee052: "Недоступно",
+        note052:
+          "По ст. 191 переход на por cuenta propia возможен только после года проживания (ст. 191.3). Ст. 191.2 предусматривает при сроке меньше года только работу по найму.",
+        fee062: "Недоступно",
+        note062:
+          "Пошлина не рассчитывается: модификация по этому основанию недоступна."
       }
     ],
 
@@ -117,13 +136,13 @@
       },
       {
         value: "accompanied",
-        label: "Проживание сопровождаемого несовершеннолетнего",
-        fee052: null,
+        label: "Ребёнок, родившийся не в Испании (EX-25, ст. 160)",
+        fee052: FEES.residenceInitial,
         note052:
-          "Определите точное основание заявления ребёнка и применимый эпиграф Modelo 790-052.",
-        fee062: null,
+          "Modelo 790-052, epígrafe 2.1.5: первоначальное разрешение на проживание сопровождаемого несовершеннолетнего. Плательщик: заявитель. Срок оплаты: 10 рабочих дней с подачи.",
+        fee062: "Не требуется",
         note062:
-          "Если оформляется только проживание ребёнка без разрешения на работу, пошлина за разрешение на работу может не требоваться."
+          "Не требуется: разрешение по ст. 160 само даёт право работать по достижении рабочего возраста, отдельное разрешение на работу не оформляется."
       },
       {
         value: "other",

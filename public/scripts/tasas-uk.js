@@ -82,25 +82,44 @@
 
     "proteccion-temporal": [
       {
-        value: "cuenta-ajena",
-        label: "Перехід із ТЗ на роботу за наймом (por cuenta ajena)",
+        value: "ajena-over-1",
+        label: "На ТЗ 1 рік і більше → por cuenta ajena (ст. 191.3)",
         fee052: FEES.residenceModification,
         note052:
-          "Modelo 790-052, epígrafe 2.5.2. Орієнтовний збір: 10,94 €. Підстава: Instrucciones SEM 2/2026, instrucción primera, artículo 191. Перевірте застосовність цієї підстави перед оплатою.",
-        fee062: "salary-dependent",
-        showSMIInfo: true,
+          "Modelo 790-052, epígrafe 2.5.2. Модифікація в дозвіл на проживання та роботу. Платник: заявник. Підстава: Instrucciones SEM 2/2026, instrucción primera; RD 1155/2024, ст. 191.3 (Hoja informativa 55). Строк оплати: 10 робочих днів із прийняття заяви до розгляду.",
+        fee062: FEES.workRenewal,
         note062:
-          "Modelo 790-062, epígrafe 3.2.1. Розмір збору залежить від винагороди. Платник: роботодавець."
+          "Modelo 790-062, epígrafe 3.2.2. Платник: роботодавець. Саме цей епіграф зазначено в Hoja informativa 55 для переходу за ст. 191.3. Тариф первинного дозволу (3.2.1) тут не застосовується."
       },
       {
-        value: "autonomo",
-        label: "Перехід із ТЗ на роботу на себе (por cuenta propia)",
+        value: "propia-over-1",
+        label: "На ТЗ 1 рік і більше → por cuenta propia (ст. 191.3)",
         fee052: FEES.residenceModification,
         note052:
-          "Modelo 790-052, epígrafe 2.5.2. Орієнтовний збір: 10,94 €. Підстава: Instrucciones SEM 2/2026, instrucción primera, artículo 191. Перевірте застосовність цієї підстави перед оплатою.",
-        fee062: FEES.workSelfEmployedInitial,
+          "Modelo 790-052, epígrafe 2.5.2. Модифікація в дозвіл на проживання та роботу. Платник: заявник. Підстава: Instrucciones SEM 2/2026, instrucción primera; RD 1155/2024, ст. 191.3 (Hoja informativa 55).",
+        fee062: FEES.workRenewal,
         note062:
-          "Modelo 790-062, epígrafe 3.3.1. Первинний дозвіл на роботу por cuenta propia. Орієнтовний збір: 203,84 €. Платник: заявник. Перед оплатою перевірте відповідний тариф."
+          "Modelo 790-062, epígrafe 3.3.2. Платник: заявник. Увага: Hoja informativa 55 прямо називає епіграф лише для cuenta ajena (3.2.2); для cuenta propia тариф 3.3.2 зазначено за аналогією. Перед оплатою уточніть в Oficina de Extranjería."
+      },
+      {
+        value: "ajena-under-1",
+        label: "На ТЗ менше 1 року → por cuenta ajena (ст. 191.2)",
+        fee052: FEES.residenceModification,
+        note052:
+          "Modelo 790-052, epígrafe 2.5.2. Платник: заявник. Підстава: RD 1155/2024, ст. 191.2 (Hoja informativa 55). Потрібні всі вимоги ст. 74, зокрема situación nacional de empleo.",
+        fee062: FEES.workRenewal,
+        note062:
+          "Modelo 790-062: у Hoja informativa 55 для цього випадку зазначено epígrafe 3.2.2. Платник: роботодавець. Оскільки дозвіл за ст. 191.2 вважається первинним, перед оплатою уточніть епіграф в Oficina de Extranjería."
+      },
+      {
+        value: "propia-under-1",
+        label: "На ТЗ менше 1 року → por cuenta propia",
+        fee052: "Недоступно",
+        note052:
+          "За ст. 191 перехід на por cuenta propia можливий лише після року проживання (ст. 191.3). Ст. 191.2 для строку менше року передбачає тільки роботу за наймом.",
+        fee062: "Недоступно",
+        note062:
+          "Збір не розраховується: модифікація за цією підставою недоступна."
       }
     ],
 
@@ -117,13 +136,13 @@
       },
       {
         value: "accompanied",
-        label: "Проживання неповнолітньої дитини, яка перебуває в супроводі",
-        fee052: null,
+        label: "Дитина, народжена не в Іспанії (EX-25, ст. 160)",
+        fee052: FEES.residenceInitial,
         note052:
-          "Визначте точну підставу заяви дитини та відповідний епіграф Modelo 790-052.",
-        fee062: null,
+          "Modelo 790-052, epígrafe 2.1.5: первинний дозвіл на проживання неповнолітнього в супроводі. Платник: заявник. Строк оплати: 10 робочих днів із подання.",
+        fee062: "Не потрібен",
         note062:
-          "Якщо оформлюється лише проживання дитини без дозволу на роботу, збір за дозвіл на роботу може не вимагатися."
+          "Не потрібен: дозвіл за ст. 160 сам дає право працювати після досягнення робочого віку, окремий дозвіл на роботу не оформлюється."
       },
       {
         value: "other",
