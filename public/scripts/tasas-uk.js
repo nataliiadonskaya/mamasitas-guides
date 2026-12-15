@@ -89,7 +89,7 @@
           "Modelo 790-052, epígrafe 2.5.2. Модифікація в дозвіл на проживання та роботу. Платник: заявник. Підстава: Instrucciones SEM 2/2026, instrucción primera; RD 1155/2024, ст. 191.3 (Hoja informativa 55). Строк оплати: 10 робочих днів із прийняття заяви до розгляду.",
         fee062: FEES.workRenewal,
         note062:
-          "Modelo 790-062, epígrafe 3.2.2. Платник: роботодавець. Саме цей епіграф зазначено в Hoja informativa 55 для переходу за ст. 191.3. Тариф первинного дозволу (3.2.1) тут не застосовується."
+          "Modelo 790-062, epígrafe 3.2.2. Платник: роботодавець. Саме цей епіграф зазначено в Hoja informativa 55 для переходу за ст. 191.3. Тариф первинного дозволу (3.2.1) тут не застосовується. На самому бланку 790-062 цей пункт може мати номер «2.2» (renovadas por cuenta ajena): обирайте за описом, а не за номером."
       },
       {
         value: "propia-over-1",
@@ -99,7 +99,7 @@
           "Modelo 790-052, epígrafe 2.5.2. Модифікація в дозвіл на проживання та роботу. Платник: заявник. Підстава: Instrucciones SEM 2/2026, instrucción primera; RD 1155/2024, ст. 191.3 (Hoja informativa 55).",
         fee062: FEES.workRenewal,
         note062:
-          "Modelo 790-062, epígrafe 3.3.2. Платник: заявник. Увага: Hoja informativa 55 прямо називає епіграф лише для cuenta ajena (3.2.2); для cuenta propia тариф 3.3.2 зазначено за аналогією. Перед оплатою уточніть в Oficina de Extranjería."
+          "Modelo 790-062, epígrafe 3.3.2. Платник: заявник. Увага: Hoja informativa 55 прямо називає епіграф лише для cuenta ajena (3.2.2); для cuenta propia тариф 3.3.2 зазначено за аналогією. Перед оплатою уточніть в Oficina de Extranjería. На самому бланку 790-062 цей пункт може мати номер «3.2» (renovadas por cuenta propia) — не плутайте з 3.2.2 з Hoja 55. Обирайте за описом, а не за номером."
       },
       {
         value: "ajena-under-1",
@@ -109,7 +109,7 @@
           "Modelo 790-052, epígrafe 2.5.2. Платник: заявник. Підстава: RD 1155/2024, ст. 191.2 (Hoja informativa 55). Потрібні всі вимоги ст. 74, зокрема situación nacional de empleo.",
         fee062: FEES.workRenewal,
         note062:
-          "Modelo 790-062: у Hoja informativa 55 для цього випадку зазначено epígrafe 3.2.2. Платник: роботодавець. Оскільки дозвіл за ст. 191.2 вважається первинним, перед оплатою уточніть епіграф в Oficina de Extranjería."
+          "Modelo 790-062: у Hoja informativa 55 для цього випадку зазначено epígrafe 3.2.2. Платник: роботодавець. Оскільки дозвіл за ст. 191.2 вважається первинним, перед оплатою уточніть епіграф в Oficina de Extranjería. На самому бланку 790-062 цей пункт може мати номер «2.2» (renovadas por cuenta ajena): обирайте за описом, а не за номером."
       },
       {
         value: "propia-under-1",
@@ -120,6 +120,16 @@
         fee062: "Недоступно",
         note062:
           "Збір не розраховується: модифікація за цією підставою недоступна."
+      },
+      {
+        value: "arraigo",
+        label: "Arraigo для осіб із ТЗ (EX-10)",
+        fee052: "38,28 €",
+        note052:
+          "Modelo 790-052, epígrafe 2.3.1: residencia temporal por circunstancias excepcionales por arraigo. Платник: заявник. Строк оплати: 10 робочих днів із подання. Підстава: Instrucciones SEM 2/2026, instrucción segunda.",
+        fee062: "Не потрібен",
+        note062:
+          "Для arraigo збір 790-062 не сплачується."
       }
     ],
 

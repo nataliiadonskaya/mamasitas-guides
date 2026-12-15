@@ -35,6 +35,10 @@
                link: '/guides/ex-25-menores/',
              },
              {
+               label: 'EX-10 Arraigo',
+               link: '/guides/ex-10-arraigo/',
+             },
+             {
                label: 'Калькулятор пошлин',
                translations: {
                  uk: 'Калькулятор зборів',
